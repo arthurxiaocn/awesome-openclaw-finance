@@ -62,8 +62,8 @@ This is a starting point; you can expand via PRs.
 - [Agentic Finance Strategy Iteration](https://x.com/nickemmons/status/2019125311485669786) - Walkthrough of an OpenClaw agent generating and deploying strategies with minimal intervention.
 
 ### Communities & Bounties
-- (Limited in searches; consider adding BNB Chain's $100k bounty for OpenClaw solutions from prior roundups, or Colosseum hackathon with 1500 agents.)
-- [Clawlett 5,000 USDC Autonomous Trading Challenge](# Clawlett 5,000 USDC Autonomous Trading Challenge) 
+- [Moltiverse Hackathon](https://moltiverse.dev/),$200K in Prizes
+- [Clawlett 5,000 USDC Autonomous Trading Challenge](https://www.moltbook.com/post/34bf7301-64d2-4923-af81-741d70dc5f02) 
 - [Colosseum hackathon with 1500 agents](https://colosseum.com/agent-hackathon/)
 - [BNB Chain $100k with Good Vibes Only: OpenClaw Edition](https://www.bnbchain.org/en/blog/win-a-share-of-100k-with-good-vibes-only-openclaw-edition)
 
